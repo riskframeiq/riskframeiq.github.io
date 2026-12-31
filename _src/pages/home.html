@@ -1,0 +1,80 @@
+path: /
+theme: home
+title: RiskFrameIQ | Exposure monitoring, penetration testing, security advisory
+description: RiskFrameIQ helps growing technology companies see what they expose online, test what they build and decide which security work comes first.
+cta_title: Tell us what prompted the question.
+cta_text: A customer request, a release, an audit date or a doubt about what is exposed is enough to start a conversation.
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1><span>See what you expose.</span> <span>Test what you build.</span> <span>Decide what comes first.</span></h1>
+      <p class="lead">RiskFrameIQ gives growing technology companies continuous exposure monitoring, hands-on penetration testing and senior security advice, before they need a full security team of their own.</p>
+      <a class="button button-light" href="/contact/">Discuss your security needs</a>
+    </div>
+    <figure>
+      {{> diagrams/home.svg }}
+      <figcaption>Illustration: a forgotten staging host, followed from discovery to decision.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="services">
+  <div class="wrap">
+    <h2 id="services">Three services, each useful on its own</h2>
+    <div class="services">
+      <article class="service">
+        <svg class="glyph glyph-exposure" viewBox="0 0 120 80" aria-hidden="true"><path d="M7 12V68H54M7 28H54M7 48H54"/><g><circle cx="7" cy="12" r="6"/><circle cx="60" cy="28" r="6"/><circle cx="60" cy="48" r="6"/></g><circle class="hit" cx="60" cy="68" r="8"/></svg>
+        <div>
+          <h3><a href="/external-exposure-management/">External Exposure Management</a></h3>
+          <p>A managed service that keeps track of your domains, hosts and exposed services, checks them for weaknesses, and watches for look-alike domains and leaked credentials.</p>
+        </div>
+        <p class="gets"><b>You receive</b> Prioritized alerts, what to do about each one, and a periodic report.</p>
+      </article>
+      <article class="service">
+        <svg class="glyph glyph-test" viewBox="0 0 120 80" aria-hidden="true"><path d="M12 32V10H118V70H12V48M47 10V46M47 62V70M83 10V22M83 38V70"/><path class="hit-line" d="M1 40H30V54H65V30H94"/><circle class="hit" cx="100" cy="30" r="7"/></svg>
+        <div>
+          <h3><a href="/penetration-testing/">Penetration Testing</a></h3>
+          <p>Manual testing of web and mobile applications, APIs, cloud infrastructure and AI systems, concentrating on the flaws automated tools do not understand.</p>
+        </div>
+        <p class="gets"><b>You receive</b> Reproducible findings, fixes ranked by risk, and a summary you can share.</p>
+      </article>
+      <article class="service">
+        <svg class="glyph glyph-plan" viewBox="0 0 120 80" aria-hidden="true"><path d="M1 28H119M1 52H119"/><g><rect class="hit" x="1" y="10" width="40" height="10"/><rect x="1" y="35" width="79" height="10"/><rect x="41" y="60" width="78" height="10"/></g></svg>
+        <div>
+          <h3><a href="/vciso-security-advisory/">vCISO &amp; Security Advisory</a></h3>
+          <p>Senior guidance on strategy, risk, budget, architecture and audit readiness, for companies where security decisions still land on the CTO.</p>
+        </div>
+        <p class="gets"><b>You receive</b> A roadmap with priorities and owners, and experienced advice when a decision is hard.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section band-sky" aria-labelledby="together">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="together">Why it helps to have all three in one place</h2>
+      <p>Most security problems cross boundaries. Here is how one ordinary mistake could look from each side.</p>
+    </div>
+    <ol class="follow">
+      <li><h3>Monitoring notices it</h3><p>A staging server set up for a demo is still online. It appears as a new host with a login page nobody expected.</p></li>
+      <li><h3>Testing explains it</h3><p>Its API accepts any valid account and returns real customer records. The risk is customer data, not an untidy server.</p></li>
+      <li><h3>Advisory settles it</h3><p>Access is closed first. Then test environments get an owner, an expiry date and no production data, so it does not come back.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="when">
+  <div class="wrap when-grid">
+    <h2 id="when">What usually brings companies here</h2>
+    <ul class="when">
+      <li><a href="/penetration-testing/"><span>An enterprise prospect asks for a recent penetration test.</span><b>Penetration Testing</b></a></li>
+      <li><a href="/external-exposure-management/"><span>Nobody can list everything the company has online.</span><b>External Exposure Management</b></a></li>
+      <li><a href="/vciso-security-advisory/"><span>SOC 2 or ISO 27001 has become a condition of a deal.</span><b>vCISO &amp; Security Advisory</b></a></li>
+      <li><a href="/penetration-testing/"><span>An AI agent is about to act on customer accounts.</span><b>Penetration Testing</b></a></li>
+      <li><a href="/vciso-security-advisory/"><span>The security budget is due and every vendor sounds urgent.</span><b>vCISO &amp; Security Advisory</b></a></li>
+    </ul>
+  </div>
+</section>
+{{> partials/cta.html }}

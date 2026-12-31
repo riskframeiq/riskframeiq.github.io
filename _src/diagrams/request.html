@@ -1,0 +1,12 @@
+<div class="request">
+  <p class="request-who">Signed in as a user of <b>Company A</b></p>
+  <div class="call">
+    <p><code>GET /api/invoices/8841</code><code class="status">200 OK</code></p>
+    <p class="call-note">Company A’s invoice. Expected.</p>
+  </div>
+  <div class="call call-hit">
+    <p><code>GET /api/invoices/8842</code><code class="status">200 OK</code></p>
+    <p class="call-note">Company B’s invoice. The API checks that the user is signed in, not that the invoice is theirs.</p>
+  </div>
+  <p class="request-end">To a scanner, both requests can look healthy.</p>
+</div>
