@@ -1,0 +1,84 @@
+path: /external-exposure-management/
+theme: exposure
+service: External Exposure Management
+title: External Exposure Management | RiskFrameIQ
+description: A managed service that continuously maps what your company exposes to the internet, flags meaningful risks and tells you what to fix first.
+cta_title: Find out what is already visible.
+cta_text: Tell us your main domains and what worries you. We will agree what may be checked before anything starts.
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>External Exposure Management</h1>
+      <p class="lead">Know what your company exposes to the internet, what changed, and what needs attention before someone else finds it.</p>
+      <a class="button" href="/contact/">Discuss your security needs</a>
+    </div>
+    <figure>
+      {{> diagrams/exposure.svg }}
+      <figcaption>Illustrative example, not a product screenshot.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="problem">
+  <div class="wrap prose-grid">
+    <h2 id="problem">Your perimeter changes faster than the list of what is in it</h2>
+    <div class="prose">
+      <p>Teams launch test environments, connect SaaS tools, move DNS records and acquire other companies’ domains. Each step is reasonable. Together they leave hosts nobody remembers and services nobody meant to publish.</p>
+      <p>Attackers look for exactly these. A scanner can produce a long list of issues, but it will not tell you which ones matter to your business or who should act.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section ruled" aria-labelledby="covers">
+  <div class="wrap">
+    <h2 id="covers">What we watch</h2>
+    <dl class="terms">
+      <div><dt>Internet-facing assets</dt><dd>Domains, subdomains, hosts and exposed services, discovered and tracked continuously.</dd></div>
+      <div><dt>Weaknesses</dt><dd>Known vulnerabilities, exposed resources and configurations that look unsafe.</dd></div>
+      <div><dt>Changes</dt><dd>New hosts, newly opened services and anything that differs from the last known state.</dd></div>
+      <div><dt>Look-alike domains</dt><dd>Registrations close to your name that could be used for phishing or fraud.</dd></div>
+      <div><dt>Leaked credentials</dt><dd>Accounts linked to your company that appear in known leaks.</dd></div>
+      <div><dt>Public information</dt><dd>Documents, secrets or technical details that should not be publicly available.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section band-navy" aria-labelledby="works">
+  <div class="wrap">
+    <h2 id="works">How the service runs</h2>
+    <ol class="steps">
+      <li><h3>Authorize</h3><p>You confirm in writing which assets are yours and which checks are allowed.</p></li>
+      <li><h3>Map</h3><p>We build a first inventory with our own technology and third-party threat intelligence. You confirm what belongs.</p></li>
+      <li><h3>Monitor</h3><p>Automated, non-destructive checks run continuously within the agreed boundaries.</p></li>
+      <li><h3>Prioritize</h3><p>Related findings are combined and ranked, so you see a short list of risks rather than raw output.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="receive">
+  <div class="wrap two-lists">
+    <div>
+      <h2 id="receive">What you receive</h2>
+      <ul class="plain">
+        <li>An inventory of what you have online</li>
+        <li>Alerts that explain the risk and the next step</li>
+        <li>Remediation recommendations your engineers can use</li>
+        <li>A periodic report on what changed and what is still open</li>
+      </ul>
+    </div>
+    <div>
+      <h2>When it is relevant</h2>
+      <ul class="plain">
+        <li>Growth, an acquisition or a rebrand left assets no one tracks</li>
+        <li>Teams can publish services without a central review</li>
+        <li>A customer or insurer asks what you expose online</li>
+        <li>Someone has used a domain that looks like yours</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="note"><b>What it is not.</b> Monitoring is continuous and automated. It is not a security operations center with analysts on duty around the clock, and it does not replace incident response.</p>
+  </div>
+</section>
+{{> partials/cta.html }}

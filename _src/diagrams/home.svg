@@ -1,0 +1,16 @@
+<svg class="diagram" viewBox="0 0 440 440" role="img" aria-labelledby="hd-t hd-d">
+<title id="hd-t">One weakness, followed from discovery to decision</title>
+<desc id="hd-d">Three stacked layers. At the top, what the internet can reach: www, api, vpn and a forgotten staging host. In the middle, how far an attacker could get: the staging host leads through a test API to customer data. At the bottom, what to do first: fix now by closing staging access, this quarter assign asset owners, later review tooling. A red line connects the staging host to the first priority.</desc>
+<g class="d-layer"><rect x="0" y="0" width="440" height="106"/><rect x="0" y="118" width="440" height="176"/><rect x="0" y="306" width="440" height="134"/></g>
+<g class="d-head"><text x="16" y="32">What the<tspan x="16" dy="19">internet</tspan><tspan x="16" dy="19">can reach</tspan></text><text x="16" y="150">How far an<tspan x="16" dy="19">attacker</tspan><tspan x="16" dy="19">could get</tspan></text><text x="16" y="338">What to<tspan x="16" dy="19">do first</tspan></text></g>
+<g class="d-line"><path d="M142 66V142M196 66V142M250 66V142"/></g>
+<path class="d-risk" d="M353 66V326"/>
+<g class="d-node"><circle cx="142" cy="60" r="7.5"/><circle cx="196" cy="60" r="7.5"/><circle cx="250" cy="60" r="7.5"/></g>
+<circle class="d-hit" cx="353" cy="60" r="11"/>
+<g class="d-label" text-anchor="middle"><text x="142" y="36">www</text><text x="196" y="36">api</text><text x="250" y="36">vpn</text><text class="d-hot" x="353" y="36">staging</text></g>
+<g class="d-box"><rect x="126" y="142" width="140" height="128"/><rect x="282" y="142" width="142" height="46"/></g>
+<rect class="d-hit" x="282" y="224" width="142" height="46"/>
+<g class="d-label" text-anchor="middle"><text x="196" y="211">Your product</text><text x="353" y="170">Test API</text><text class="d-onred" x="353" y="252">Customer data</text></g>
+<g class="d-rank"><rect class="d-first" x="126" y="326" width="298" height="30"/><rect x="126" y="362" width="236" height="28"/><rect x="126" y="396" width="140" height="28"/></g>
+<g class="d-label"><text class="d-onred" x="138" y="346">Fix now: close staging access</text><text x="138" y="381">This quarter: asset owners</text><text x="138" y="415">Later: tooling</text></g>
+</svg>

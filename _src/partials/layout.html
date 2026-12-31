@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+{{#if noindex}}<meta name="robots" content="noindex">{{else}}<link rel="canonical" href="{{ canonical }}">{{/if}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ url }}/assets/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RiskFrameIQ: external exposure management, penetration testing and security advisory">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06214a">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+{{> partials/fonts.html }}
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<!-- structured-data -->
+</head>
+<body class="page-{{ theme }}">
+<a class="skip" href="#main">Skip to content</a>
+{{> partials/header.html }}
+<main id="main">
+{{ content }}
+</main>
+{{> partials/footer.html }}
+</body>
+</html>

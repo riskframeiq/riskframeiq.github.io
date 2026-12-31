@@ -1,0 +1,38 @@
+path: /contact/
+theme: contact
+title: Contact RiskFrameIQ | Discuss your security needs
+description: Contact RiskFrameIQ about external exposure management, penetration testing or security advisory, and see what happens after your first message.
+---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Discuss your security needs</h1>
+      {{#if email}}<p class="lead">Write to us with a few lines about your company and what prompted the question.</p>
+      <p class="reach"><a href="mailto:{{ email }}">{{ email }}</a></p>
+      <p>You can also find us on <a href="{{ linkedin }}" rel="noopener">LinkedIn</a>.</p>{{else}}<p class="lead">Contact us through our LinkedIn page with a few lines about your company and what prompted the question.</p>
+      <p><a class="button" href="{{ linkedin }}" rel="noopener">RiskFrameIQ on LinkedIn</a></p>{{/if}}
+    </div>
+    <div class="brief">
+      <h2>What helps us reply usefully</h2>
+      <ul class="plain">
+        <li>What your company does and roughly how large it is</li>
+        <li>What prompted this: a customer, an audit, a release, a concern</li>
+        <li>The systems or decisions involved, in general terms</li>
+        <li>Any date you are working toward</li>
+      </ul>
+      <p class="caution"><b>Please leave out</b> passwords, personal data and details of unfixed vulnerabilities. We will agree a safe way to share them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="next">
+  <div class="wrap">
+    <h2 id="next">What happens next</h2>
+    <ol class="steps">
+      <li><h3>Introductory call</h3><p>A short conversation about your context and what is behind the request.</p></li>
+      <li><h3>Scope</h3><p>We agree what is included, what is not, and the timing.</p></li>
+      <li><h3>Proposal</h3><p>You receive the activities, timeline and cost in writing.</p></li>
+      <li><h3>Start</h3><p>Work begins on the agreed date, with confidentiality terms already in place.</p></li>
+    </ol>
+  </div>
+</section>
